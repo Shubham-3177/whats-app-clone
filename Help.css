@@ -1,0 +1,120 @@
+.header
+{
+    height: 55px;
+    width: 100.8%;
+    margin: -8px 0px 0px -8px;
+    background-color:  #128c7e;
+    position: fixed;
+}
+.header img
+{
+    height: 40px;
+    width: 40px;
+    margin: 7px 0px 0px 25px;
+}
+.header-text
+{
+    font-family: sans-serif;
+    font-weight: bold;
+    color: white;
+    margin: -32px 0px 0px 70px;
+    font-size: 18px;
+}
+.nav-bar
+{
+    height: 693px;
+    width: 380px;
+    margin: 48px 0px 0px -8px;
+    position: fixed;
+    box-shadow: 0px 0px 10px gray;
+}
+.btn button
+{
+    padding: 15px 300px 10px 30px;
+    margin: 20px 0px 0px 10px;
+    background-color: white;
+    border: none;
+}
+.btn button:hover
+{
+    background-color: rgb(224, 221, 221);
+    border-radius: 15px;
+}
+.text1
+{
+    font-family: sans-serif;
+    font-weight: bold;
+    margin: -33px 0px 0px 80px;
+    font-size: 18px;
+}
+.container1
+{
+    height: 730px;
+    width: 1135px;
+    margin: 48px 0px 0px 370px;
+    position: absolute;
+}
+.text2
+{
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    margin: 40px 0px 0px 120px;
+}
+.input input
+{
+    padding: 23px 0px 23px 50px;
+    margin: 20px 0px 0px 120px;
+    font-size: 18px;
+    border-radius: 20px;
+    border: none;
+    background-color: whitesmoke;
+}
+.input img
+{
+    margin: 20px 0px -5px -800px;
+}
+.text3
+{
+    font-family: sans-serif;
+    font-weight: initial;
+    font-size: 18px;
+    margin: 20px 0px 0px 120px;
+    color:#169c8c;
+}
+.text3:hover
+{
+    text-decoration: underline;
+}
+.img img
+{
+    margin: -300px 0px 0px 600px;
+}
+.footer
+{
+    height: 200px;
+    width: 1135px;
+    margin: 580px 0px 0px 376px;
+    position: absolute;
+    background-color: whitesmoke;
+}
+.footer ol
+{
+    list-style-type: none;
+    font-family: sans-serif;
+}
+.footer li
+{
+    padding: 30px 0px 0px 0px;
+    color: gray;
+}
+.f-flex
+{
+    display: flex;
+    justify-content: space-evenly;
+}
+ol img
+{
+    height: 50px;
+    width: 250px;
+}
